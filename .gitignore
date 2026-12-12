@@ -1,0 +1,11 @@
+.venv/
+.idea/
+__pycache__/
+*.pyc
+.env
+du_lieu/
+sao_luu/
+bao_cao/*.txt
+*.csv
+*.docx
+*.pdf
